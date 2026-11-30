@@ -1,5 +1,9 @@
-![image.png](https://github.com/Leo-John233/DIY-Harmonic-Equatorial-Mount/blob/main/pictures/Chat%20history/1.png)
-![image.png](https://github.com/Leo-John233/DIY-Harmonic-Equatorial-Mount/blob/main/pictures/Chat%20history/2.png)
-![image.png](https://github.com/Leo-John233/DIY-Harmonic-Equatorial-Mount/blob/main/pictures/Chat%20history/3.png)
-![image.png](https://github.com/Leo-John233/DIY-Harmonic-Equatorial-Mount/blob/main/pictures/Chat%20history/4.png)
-![image.jpg](https://github.com/Leo-John233/DIY-Harmonic-Equatorial-Mount/blob/main/pictures/Chat%20history/5.jpg)
+![聊天记录 1](./1.png)
+
+![聊天记录 2](./2.png)
+
+![聊天记录 3](./3.png)
+
+![聊天记录 4](./4.png)
+
+![聊天记录 5](./5.jpg)

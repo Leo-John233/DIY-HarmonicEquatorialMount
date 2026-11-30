@@ -2,7 +2,7 @@
 
 # DIY 双 25-100 谐波赤道仪
 
-自己画结构、打主控板、改 OnStep 4.24 固件折腾出来的开源谐波赤道仪。整机连纬度座约 2900 元，挂 13 kg 牛反实拍稳定导星 0.4″–0.6″。
+一款面向天文摄影爱好者的开源谐波赤道仪，基于定制 MaxESP3 控制板与深度适配的 OnStep 4.24 固件，兼顾便携性、载重能力与高性价比
 
 <p>
   <a href="./README.md"><img src="https://img.shields.io/badge/简体中文-4285F4?style=flat-square&logo=googletranslate&logoColor=white" alt="简体中文"></a>
@@ -215,9 +215,9 @@
 机械主体由 CNC 铝合金外壳和纬度座、两台 25-100 谐波减速器、2GT 10 mm 同步带（20T / 80T，80T 惰轮需按图做少量机加工改造）、带尾端电磁抱闸的 RA 双出轴步进电机，以及 PETG-GF/CF 打印的减速器保护罩和传感器支架组成。底座接口可以按习惯适配常见三脚架。
 
 <p align="center">
-  <img src="./images/Assembly%20process/DSC%20(5).JPG" alt="2GT 同步带传动与光电传感器" width="48%">
-  &nbsp;
-  <img src="./images/Assembly%20process/DSC%20(11).JPG" alt="RA 轴步进电机与掉电电磁抱闸" width="48%">
+  <img src="./images/Assembly%20process/DSC%20(5).JPG" alt="2GT 同步带传动与光电传感器" height="320">
+  &nbsp;&nbsp;
+  <img src="./images/Assembly%20process/DSC%20(11).JPG" alt="RA 轴步进电机与掉电电磁抱闸" height="320">
 </p>
 <p align="center"><sub>左：2GT 4:1 皮带传动与原点/限位光电传感器 &nbsp;|&nbsp; 右：CNC 框架内的 RA 双出轴步进电机与电磁抱闸</sub></p>
 

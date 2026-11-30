@@ -2,7 +2,7 @@
 
 # DIY Dual 25-100 Harmonic Equatorial Mount
 
-An open-source harmonic mount I designed from scratch—custom CNC housing, custom controller PCB, and heavily tweaked OnStep 4.24 firmware. Total build comes in around 2,900 RMB with the latitude base, guiding at 0.4″–0.6″ RMS under a 13 kg Newtonian rig.
+An open-source harmonic equatorial mount built for amateur astrophotographers, powered by a custom MaxESP3 controller board and customized OnStep 4.24 firmware—balancing portability, payload capacity, and build cost.
 
 <p>
   <a href="./README.md"><img src="https://img.shields.io/badge/简体中文-555555?style=flat-square&logo=googletranslate&logoColor=white" alt="简体中文"></a>
@@ -215,9 +215,9 @@ Guides and configs:
 The mount combines a CNC aluminum housing and latitude wedge, two 25-100 harmonic reducers, 10 mm 2GT belts (20T / 80T; the 80T pulley needs minor machining per the drawings), a dual-shaft RA stepper with a rear electromagnetic power-off brake, and PETG-GF/CF printed shrouds and sensor brackets. The base can be adapted to standard astronomy tripods.
 
 <p align="center">
-  <img src="./images/Assembly%20process/DSC%20(5).JPG" alt="2GT belt drive and optical sensors" width="48%">
-  &nbsp;
-  <img src="./images/Assembly%20process/DSC%20(11).JPG" alt="RA dual-shaft stepper motor and electromagnetic brake" width="48%">
+  <img src="./images/Assembly%20process/DSC%20(5).JPG" alt="2GT belt drive and optical sensors" height="320">
+  &nbsp;&nbsp;
+  <img src="./images/Assembly%20process/DSC%20(11).JPG" alt="RA dual-shaft stepper motor and electromagnetic brake" height="320">
 </p>
 <p align="center"><sub>Left: 2GT 4:1 belt drive with optical home &amp; limit sensors &nbsp;|&nbsp; Right: RA dual-shaft stepper with rear power-off brake</sub></p>
 
